@@ -1,0 +1,21 @@
+# 訓練產出（通常很大，不上傳）
+models/
+tensorboard/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
